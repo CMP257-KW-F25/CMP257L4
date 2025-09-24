@@ -1,0 +1,86 @@
+body{
+background-color: beige ; 
+margin: 0;
+padding: 0;
+
+}
+header,footer{
+    color:whitesmoke;
+    text-align: center;
+    background-color:#00A36C;
+    margin: 0;
+    padding :20px;
+}
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+h2{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:darkblue ;
+}
+#temp{
+    color: whitesmoke;
+}
+form{
+
+    background-color: whitesmoke;
+    border: 1px solid rgb(167, 167, 167);
+    width: 500px;
+
+    height: auto;
+    padding: 20px;
+    border-radius: 2%;
+}
+section{
+    padding: 100px;
+     display: flex;
+  justify-content: center;
+  
+    
+}
+.mid{
+    padding-left: 100px;
+}
+
+.mid input, textarea, select{
+
+    width: 100%;
+}
+
+.butttt{
+    margin-left: 180px;
+}
+
+.khaldoun input{
+    width: 50px;
+    max-width: 50px;
+    margin-left:30%;
+    padding: 0;
+}
+
+#res{
+    background-color: #00A36C;
+    border: 1px solid black;
+    color:whitesmoke;
+    border-radius: 15%;
+    
+}
+#sub{
+
+    background-color: blue;
+    border: 1px solid black;
+    color:whitesmoke;
+    border-radius: 15%;
+}
+#juicyMelons{
+    background-color: whitesmoke;
+    border: 1px solid rgb(167, 167, 167);   
+    border-radius: 2%;
+    
+}
+#cp{
+    text-align: center;
+    margin-top: 2%;
+}
